@@ -1,0 +1,47 @@
+:root {
+  color-scheme: dark;
+  --bg: #030711;
+  --fg: #f6f6fb;
+  --accent: #8fd6ff;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle at 30% 15%, #152940 0%, var(--bg) 65%);
+  color: var(--fg);
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+}
+
+.frame {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.hint {
+  position: absolute;
+  bottom: 1.75rem;
+  right: 2rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.55);
+}
